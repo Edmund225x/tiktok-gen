@@ -1,6 +1,6 @@
 # TikTok Gen
 
-A Discord bot that creates short, Reddit-story-style videos. It writes a story from a title (OpenAI + Pinecone), voices it with ElevenLabs, adds word-by-word subtitles and a title card over a background video, then posts the finished video to Slack.
+A Discord bot that creates short, Reddit-story-style videos. You can give the bot any idea and theme from horror, to AITA, etc. It writes a story from a title (OpenAI + Pinecone), voices it with ElevenLabs, adds word-by-word subtitles and a title card over a background video, then posts the finished video to Slack.
 
 ## Video walkthroughs (Loom)
 
