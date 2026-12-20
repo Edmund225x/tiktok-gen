@@ -1,0 +1,13 @@
+venv/
+.env
+__pycache__/
+files_modified/*.csv
+files_store/*.csv
+*.csv
+!USzipcodes.csv
+*.mkv
+*.wav
+*.mp4
+*.png
+*.json
+!title_templates/*.png
